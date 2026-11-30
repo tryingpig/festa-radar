@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:01:13+09:00",
+  "updatedAt": "2026-11-30T19:31:21+09:00",
   "count": 678,
   "festivals": [
     {
@@ -11236,18 +11236,25 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-27",
       "venue": "entry55 [사당]",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307859_261130_173440.jpg",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307859_261130_185139.jpg",
       "state": "공연예정",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
-      "region": "",
-      "price": "",
-      "timeInfo": "",
+      "region": "서울특별시",
+      "price": "전석 35,000원",
+      "timeInfo": "목요일(14:00,18:00,21:00), 금요일(13:30,17:30,20:30), 토요일(17:30,20:30), 일요일(16:30,19:30)",
       "organizer": "",
-      "cast": "",
-      "registeredAt": "",
-      "ticketLinks": []
+      "cast": "김한울, 정현우, 김지현, 김치호, 이준영, 유택언, 최은규 등",
+      "registeredAt": "2026-11-30",
+      "ticketLinks": [
+        {
+          "vendor": "네이버N예약",
+          "color": "#888888",
+          "url": "https://booking.naver.com/booking/12/bizes/764264",
+          "linkType": "direct"
+        }
+      ]
     },
     {
       "id": "PF307806",
