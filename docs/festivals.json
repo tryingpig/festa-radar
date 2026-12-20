@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:55:32+09:00",
-  "count": 619,
+  "updatedAt": "2026-12-20T16:02:04+09:00",
+  "count": 552,
   "festivals": [
     {
       "id": "PF303832",
@@ -55,32 +55,6 @@
       ]
     },
     {
-      "id": "PF308935",
-      "name": "ANFISA LETYAGO",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-19",
-      "venue": "에스팩토리",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308935_261214_164917.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "얼리버드 1차 35,000원, 얼리버드 2차 55,000원",
-      "timeInfo": "금요일(20:00)",
-      "organizer": "",
-      "cast": "",
-      "registeredAt": "2026-12-14",
-      "ticketLinks": [
-        {
-          "vendor": "KREAM",
-          "color": "#888888",
-          "url": "https://kream.co.kr/products/1223832",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF307107",
       "name": "DAY6 Special Concert: The Present",
       "startDate": "2026-12-18",
@@ -102,32 +76,6 @@
           "vendor": "NOL티켓",
           "color": "#7B2FF2",
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016335",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF306175",
-      "name": "LEE MIN WOO CONCERT, MERRY M: Home in love",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-19",
-      "venue": "일지아트홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306175_261112_100228.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 154,000원",
-      "timeInfo": "금요일(20:00), 토요일(13:00,17:00)",
-      "organizer": "(주)본부엔터테인먼트",
-      "cast": "이민우",
-      "registeredAt": "2026-11-12",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214274",
           "linkType": "direct"
         }
       ]
@@ -198,32 +146,6 @@
           "vendor": "YES24",
           "color": "#003399",
           "url": "https://ticket.yes24.com/Perf/60280",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF306549",
-      "name": "안치환 Concert: 아듀 2026",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-19",
-      "venue": "연남스페이스",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306549_261116_151306.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 90,000원",
-      "timeInfo": "금요일(19:00), 토요일(16:00)",
-      "organizer": "(주) A&L Ent(에이앤엘이엔티)",
-      "cast": "안치환",
-      "registeredAt": "2026-11-16",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016412",
           "linkType": "direct"
         }
       ]
@@ -345,70 +267,6 @@
       ]
     },
     {
-      "id": "PF307060",
-      "name": "ABOUT (어바웃) 단독 콘서트: Homecoming",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "생기 스튜디오",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307060_261120_115607.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "스탠딩 77,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "스튜디오 빅블루(Studio Big Blue)",
-      "cast": "",
-      "registeredAt": "2026-11-20",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214318",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF304495",
-      "name": "AILEE BAND CONCERT: I AM : WE ARE [대전]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "우송예술회관",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304495_261026_152156.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "대전광역시",
-      "price": "R석 143,000원, S석 132,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주) 컨셉케이컴퍼니 CONCEPT.K COMPANY, (주)에이바운드엔터테인먼트(ABOUND), (주)에프엘엔터테인먼트",
-      "cast": "이예진 등",
-      "registeredAt": "2026-10-26",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1758247",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014229",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60703",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF300887",
       "name": "AKMU CONCERT: 소문의 낙원 (Paradise of Rumors) [부산]",
       "startDate": "2026-12-19",
@@ -430,32 +288,6 @@
           "vendor": "YES24",
           "color": "#003399",
           "url": "https://ticket.yes24.com/Perf/60020",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307825",
-      "name": "Call ME: 언제든지 달려갈께",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "세티 라이브홀 (SETI LIVE HALL)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307825_261130_154211.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "S석 120,000원, 현장판매 25,000원, 사전예약 20,000원",
-      "timeInfo": "토요일(17:30)",
-      "organizer": "",
-      "cast": "",
-      "registeredAt": "2026-11-30",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1293964",
           "linkType": "direct"
         }
       ]
@@ -525,32 +357,6 @@
       ]
     },
     {
-      "id": "PF304358",
-      "name": "LOCO CONCERT: EASY!",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "명화라이브홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304358_261023_162611.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "VIP석 154,000원, R석 121,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "크림라이브유나이티드(CREAMLIVE UNITED)",
-      "cast": "권혁우",
-      "registeredAt": "2026-10-23",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014836",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF302334",
       "name": "LUCK LIFE TOUR: Hanashi no Tsuzuki in Korea",
       "startDate": "2026-12-19",
@@ -583,554 +389,6 @@
       ]
     },
     {
-      "id": "PF307125",
-      "name": "NAC@클럽 스테이지 [부산]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "낙동아트센터",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307125_261120_154216.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "부산광역시",
-      "price": "전석 10,000원",
-      "timeInfo": "토요일(11:00,17:00)",
-      "organizer": "낙동아트센터",
-      "cast": "최시언, 차솔빈, 김민경, 김다영, 허진호, 김재선, 송찬경 등",
-      "registeredAt": "2026-11-20",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1774075",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60939",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307128",
-      "name": "NEMESIS Nightfall to Snowfall Tour: 노을에서 눈꽃까지 [서울]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "웨스트브릿지 라이브홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307128_261120_160458.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 77,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "포엠엔터테인먼트",
-      "cast": "최성우, 노승호, 하세빈, 정의석",
-      "registeredAt": "2026-11-20",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016398",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307765",
-      "name": "Noridogam seoul mini tour with 김부민 [페어링 혜화]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "페어링",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307765_261130_132459.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 55,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "우리모두스튜디오",
-      "cast": "김민수, 김부민",
-      "registeredAt": "2026-11-30",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214398",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307852",
-      "name": "Open Record Night Vol.45, 최민석 Ensemble: Ghost Story",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "문래레코드",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307852_261130_165519.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 25,000원",
-      "timeInfo": "토요일(20:00)",
-      "organizer": "",
-      "cast": "최민석, 홍준표, 김예찬, 홍승민, 최민석",
-      "registeredAt": "2026-11-30",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/5/bizes/725537",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF308554",
-      "name": "ROCKSTARS AND SMOKING BARRELS VOL.03: 베이비카이트 (Babykite) 단독 공연",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "MZW 무작위",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308554_261209_114607.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석(스탠딩)  20,000원",
-      "timeInfo": "토요일(20:00)",
-      "organizer": "림보(LIMBO)",
-      "cast": "",
-      "registeredAt": "2026-12-09",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/67511",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017563",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214479",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "타임티켓",
-          "color": "#888888",
-          "url": "https://timeticket.co.kr/product/7635",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF306457",
-      "name": "Ritu X Christmas Concert in Brazil [대전]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "재즈인연구소",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306457_261116_110803.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "세종특별자치시",
-      "price": "전석 50,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "재즈인랩",
-      "cast": "김현웅, 박정욱, 김한, 김종현",
-      "registeredAt": "2026-11-16",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/793805",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF303755",
-      "name": "SUPER Concert X: 다시 쓰는 추억 [청주]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "청주 오스코",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303755_261019_141113.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "충청북도",
-      "price": "전석 99,000원",
-      "timeInfo": "토요일(16:00)",
-      "organizer": "CJB청주방송",
-      "cast": "홍록기, 김완선, 김창열, 현진영, 김현정, 김원준 등",
-      "registeredAt": "2026-10-19",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014922",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305521",
-      "name": "THE PLAYER Season 4, HYNN (박혜원) : White Night [김해]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "김해서부문화센터",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305521_261105_110352.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경상남도",
-      "price": "R석 143,000원, S석 121,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "(재) 김해문화관광재단",
-      "cast": "박혜원",
-      "registeredAt": "2026-11-05",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1769984",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60855",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307905",
-      "name": "TONE STUDIO LIVE, 여유와 설빈",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "톤스튜디오 서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307905_261201_114844.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 44,000원",
-      "timeInfo": "토요일(19:00)",
-      "organizer": "톤엔터",
-      "cast": "황동규, 박설빈",
-      "registeredAt": "2026-12-01",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214375",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307912",
-      "name": "TONE Studio Stay-easy, 염소의 뿔 개의 심장",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "톤스튜디오 서울",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307912_261201_130540.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 35,000원",
-      "timeInfo": "토요일(16:00)",
-      "organizer": "톤엔터",
-      "cast": "이재경, 이종서",
-      "registeredAt": "2026-12-01",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214428",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307917",
-      "name": "TUNE UP STAGE, 웨터 단독공연: LTNS",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "CJ아지트 광흥창",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307917_261201_132214.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "스탠딩 66,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주) 씨에이엠위더스(CAM)",
-      "cast": "",
-      "registeredAt": "2026-12-01",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214437",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307188",
-      "name": "UmYull 3rd Concert: Dear Cheska [부산]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "KT&G 상상마당 라이브홀 [부산]",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307188_261123_133001.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "부산광역시",
-      "price": "전석 88,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "크레이프사운드",
-      "cast": "최선율, 최운율",
-      "registeredAt": "2026-11-23",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214269",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF306284",
-      "name": "WAVE of ECLIPSE [고양]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "킨텍스",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306284_261112_150728.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경기도",
-      "price": "VIP석 165,000원, R석 143,000원, S석 132,000원",
-      "timeInfo": "토요일(13:00,18:30)",
-      "organizer": "(주)워너뮤직코리아, (주)파카이엔터테인먼트, 요요엔터테인먼트",
-      "cast": "박성호, 이상혁, 명재현, 한동민, 김동현, 김운학, 임현식 등",
-      "registeredAt": "2026-11-12",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1777662",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/61039",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF306507",
-      "name": "구로아트밸리 예술극장 송년콘서트: 우리의 청춘 리플레이 RE: PLAY",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "구로아트밸리",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306507_261116_135344.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 20,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "(재)구로문화재단, (주)메이시안, 이음아트컴퍼니",
-      "cast": "김승주, 심신, 김승미 등",
-      "registeredAt": "2026-11-16",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016527",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF302863",
-      "name": "김경호 락 크리스마스 콘서트",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "성신여자대학교 운정그린캠퍼스",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302863_261012_103646.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 110,000원",
-      "timeInfo": "토요일(16:00,19:30)",
-      "organizer": "(주)프로덕션이황",
-      "cast": "김경호",
-      "registeredAt": "2026-10-12",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014552",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF304949",
-      "name": "김뜻돌 클럽 투어: 하나에게 [전주]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "더뮤지션",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304949_261030_142029.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "전북특별자치도",
-      "price": "스탠딩 77,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "래프터스(rafters.seoul)",
-      "cast": "김지민",
-      "registeredAt": "2026-10-30",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214196",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305082",
-      "name": "김종국 콘서트: EDITION 국룰 [부산]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "KBS홀 [부산]",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305082_261102_140228.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "부산광역시",
-      "price": "R석 154,000원, S석 143,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "(주)밝은누리, (주)밝은누리",
-      "cast": "김종국",
-      "registeredAt": "2026-11-02",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015634",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/61335",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305149",
-      "name": "꿈의 숲 시즌콘서트, 신인류: Winter Blossom",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "꿈의숲아트센터",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305149_261102_162801.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 66,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "(재)세종문화회관 꿈의숲아트센터",
-      "cast": "신온유, 하형언, 문정환",
-      "registeredAt": "2026-11-02",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004885",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "세종문화회관",
-          "color": "#888888",
-          "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37781&menuNo=1200007",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF304759",
-      "name": "낭만콘서트 뮤직페스타 season2, 자전거 탄 풍경 & 여행스케치 [인천]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "계양문화회관",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304759_261028_160520.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "etc",
-      "category": "기타",
-      "region": "인천광역시",
-      "price": "전석 30,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "(주)엔엔터테인먼트",
-      "cast": "",
-      "registeredAt": "2026-10-28",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015713",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "엔티켓",
-          "color": "#888888",
-          "url": "https://www.enticket.com:469/pfm/sub01_view.html?pfmIng=1&p_idx=4473",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF303620",
       "name": "노을 연말콘서트: 노을산장",
       "startDate": "2026-12-19",
@@ -1152,96 +410,6 @@
           "vendor": "NOL티켓",
           "color": "#7B2FF2",
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014740",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF302186",
-      "name": "다이나믹 듀오 단독 콘서트: 가끔씩 오래 보자 [대전]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "충남대학교 정심화국제문화회관",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302186_261001_103932.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "대전광역시",
-      "price": "전석 143,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주)공연마루",
-      "cast": "김윤성, 최재호",
-      "registeredAt": "2026-10-01",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013730",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF301253",
-      "name": "더 보컬 [제주]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "한라아트홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301253_260918_104552.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "제주특별자치도",
-      "price": "VIP석 129,000원, R석 109,000원",
-      "timeInfo": "토요일(16:00)",
-      "organizer": "(주)빅터크리에이티브",
-      "cast": "강창모, 고한규, 정순원",
-      "registeredAt": "2026-09-18",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/65705",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1740750",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "https://nol.yanolja.com/ticket/products/26015292",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307472",
-      "name": "데이데이 콘서트 Ⅱ. 소란 콘서트 [안양]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "평촌아트홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307472_261125_152619.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경기도",
-      "price": "전석 50,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "(재) 안양문화예술재단(안양아트센터)",
-      "cast": "고영배",
-      "registeredAt": "2026-11-25",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016924",
           "linkType": "direct"
         }
       ]
@@ -1273,154 +441,6 @@
       ]
     },
     {
-      "id": "PF296526",
-      "name": "라틴 키친 루나의 연말 재즈 콘서트: 크리스마스 멜로디 [수원]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "정조테마공연장",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF296526_260721_112733.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경기도",
-      "price": "전석 30,000원",
-      "timeInfo": "토요일(16:00)",
-      "organizer": "(재) 수원문화재단(수원SK아트리움)",
-      "cast": "전우영, 김강빈, 이기현, 고상지, 최문석",
-      "registeredAt": "2026-07-21",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009812",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF309069",
-      "name": "락 다이브 [울산]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "로얄앵커 [울산]",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309069_261216_134031.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "울산광역시",
-      "price": "사전예약 15,000원, 현장판매 20,000원",
-      "timeInfo": "토요일(19:30)",
-      "organizer": "",
-      "cast": "",
-      "registeredAt": "2026-12-16",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017629",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF300193",
-      "name": "론 브랜튼의 재즈 크리스마스! [수원]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "경기아트센터(구. 경기도문화의전당)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300193_260904_150411.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경기도",
-      "price": "R석 69,000원, S석 59,000원, A석 49,000원",
-      "timeInfo": "토요일(18:30)",
-      "organizer": "뮤지컬파크",
-      "cast": "론 브랜튼, 정재동, 임경진, 매뉴엘 웨이언드, 이주미",
-      "registeredAt": "2026-09-04",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1726260",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012817",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/59993",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307100",
-      "name": "리메이 단독 콘서트: ROAD TO ROCKSTAR Vol.3: ONE",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "Vel.R 벨르 (구. 벨로주 [홍대])",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307100_261120_142037.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 66,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주)엔터크라우드, 핀(PIN)",
-      "cast": "오예림",
-      "registeredAt": "2026-11-20",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214307",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF304908",
-      "name": "먼데이키즈 연말 콘서트: 여정, 두번째 다시 우리 [부평]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "부평아트센터",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304908_261030_115323.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "인천광역시",
-      "price": "R석 121,000원, S석 99,000원",
-      "timeInfo": "토요일(16:00)",
-      "organizer": "(주)먼데이키즈 컴퍼니",
-      "cast": "이진성",
-      "registeredAt": "2026-10-30",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/66536",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1764841",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF303546",
       "name": "메이트 단독 콘서트: be with mate",
       "startDate": "2026-12-19",
@@ -1442,486 +462,6 @@
           "vendor": "NOL티켓",
           "color": "#7B2FF2",
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014661",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307739",
-      "name": "문래재즈IN, 연말스페셜: 재즈피아니스트 이지영, 망각의 숲",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "문래재즈IN",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307739_261130_115808.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 33,000원",
-      "timeInfo": "토요일(19:00)",
-      "organizer": "문래재즈인",
-      "cast": "이지영, 최은창, 석다연, 송하철",
-      "registeredAt": "2026-11-30",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/5/bizes/1077335",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017111",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF303658",
-      "name": "백지영 전국투어 콘서트: 백일몽 [대구]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "천마아트센터",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303658_261022_153516.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경상북도",
-      "price": "VIP석 165,000원, R석 143,000원, S석 121,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주)밝은누리, (주)제이제이팩토리, (주)트라이어스엔터테인먼트",
-      "cast": "백지영",
-      "registeredAt": "2026-10-16",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/66279",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1757015",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014659",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60655",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF306613",
-      "name": "베니 그린 솔로 피아노 [대구]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "베리어스 재즈클럽",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306613_261116_171736.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "대구광역시",
-      "price": "전석 70,000원",
-      "timeInfo": "토요일(20:00)",
-      "organizer": "플러스히치",
-      "cast": "베니 그린",
-      "registeredAt": "2026-11-16",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/66972",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1775111",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016297",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305276",
-      "name": "변진섭 전국투어 콘서트: 변천사 시즌 2.7: 타임머신 [서울 (앵콜) ]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "KBS스포츠월드(아레나)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305276_261103_141347.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "VIP석 132,000원, R석 110,000원, S석 99,000원, A석 88,000원",
-      "timeInfo": "토요일(15:00)",
-      "organizer": "(주)좋은콘서트, 굿초이스",
-      "cast": "변진섭",
-      "registeredAt": "2026-11-03",
-      "ticketLinks": [
-        {
-          "vendor": "2TM(우리은행)",
-          "color": "#888888",
-          "url": "https://www.2tm.co.kr/ticket/11061",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "https://www.ticketlink.co.kr/product/66706",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1769775",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015752",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60938",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307119",
-      "name": "사뮈 10주년 기념: 진심 투어 [전주]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "롱플레이어",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307119_261120_151535.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경기도",
-      "price": "전석 32,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "마운드미디어",
-      "cast": "여민환",
-      "registeredAt": "2026-11-20",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214340",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307409",
-      "name": "새빛 첫 번째 단독콘서트, 은하회랑 with 무지개여자예술학원",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "카페 언플러그드",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307409_261125_122813.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 33,000원",
-      "timeInfo": "토요일(20:00)",
-      "organizer": "컬러톤즈(color tones)",
-      "cast": "",
-      "registeredAt": "2026-11-25",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214360",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305220",
-      "name": "소향 X 김기태 THE GREATEST: 전율 [서울]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "KBS스포츠월드(아레나)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305220_261103_113609.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "VIP석 143,000원, R석 132,000원, S석 110,000원, A석 99,000원",
-      "timeInfo": "토요일(20:00)",
-      "organizer": "(주)좋은콘서트, 굿초이스",
-      "cast": "김소향, 김기태",
-      "registeredAt": "2026-11-03",
-      "ticketLinks": [
-        {
-          "vendor": "2TM(우리은행)",
-          "color": "#888888",
-          "url": "https://www.2tm.co.kr/ticket/11060",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/66707",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1769774",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015730",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60934",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305248",
-      "name": "송년콘서트, 트롯 빅쇼 [부산]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "금정문화회관",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305248_261103_131412.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "부산광역시",
-      "price": "R석 60,000원, S석 40,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "금정문화회관",
-      "cast": "김희재, 송민준, 설하윤",
-      "registeredAt": "2026-11-03",
-      "ticketLinks": [
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60908",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF308020",
-      "name": "숲세권 라이브, 제아의 노래와 이야기: Lisianthius",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "숲세권 라이브 카인드스퀘어점",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308020_261202_140935.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 77,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "폰드메이커스",
-      "cast": "김효진",
-      "registeredAt": "2026-12-02",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214432",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307930",
-      "name": "숲세권 라이브, 혜이니 단독 공연: 당근밭의 파수꾼",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "숲세권 라이브",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307930_261201_140209.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 55,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "폰드메이커스",
-      "cast": "김혜인",
-      "registeredAt": "2026-12-01",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214431",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF303977",
-      "name": "슈퍼콘서트X: 다시 쓰는 추억 [청주]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "청주 오스코",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303977_261021_113849.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "충청북도",
-      "price": "일반석 99,000원, 얼리버드 79,200원",
-      "timeInfo": "토요일(16:00)",
-      "organizer": "",
-      "cast": "홍록기, 김완선, 허현석, 김창열, 김현정, 김원준 등",
-      "registeredAt": "2026-10-21",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/66378",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1758313",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305740",
-      "name": "안성맞춤아트홀 송년음악회, 주현미: 가요 백년을 노래하다 [안성]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "안성맞춤아트홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305740_261109_124402.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경기도",
-      "price": "R석 40,000원, S석 30,000원, A석 20,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "안성시 문화예술사업소",
-      "cast": "주현미",
-      "registeredAt": "2026-11-09",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014770",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307163",
-      "name": "엔분의일",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "KT&G 상상마당 라이브홀 [마포]",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307163_261123_121142.png",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 66,000원",
-      "timeInfo": "토요일(17:30)",
-      "organizer": "Palette (팔레트)",
-      "cast": "",
-      "registeredAt": "2026-11-23",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214301",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF304007",
-      "name": "엠씨더맥스 이수 콘서트: 겨울나기 [대구]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "엑스코(exco)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304007_261021_133917.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "대구광역시",
-      "price": "R석 165,000원, S석 154,000원, A석 143,000원, B석 132,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주)공연마루",
-      "cast": "전광철",
-      "registeredAt": "2026-10-21",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015063",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305935",
-      "name": "연정 (YEONJEONG) 단독공연: 사랑에 춤추고",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "XSCALA(엑스칼라)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305935_261110_110900.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 77,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주)Master Plan Music Group(MPMG, 엠피엠지)",
-      "cast": "",
-      "registeredAt": "2026-11-10",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015940",
           "linkType": "direct"
         }
       ]
@@ -1953,110 +493,6 @@
       ]
     },
     {
-      "id": "PF308968",
-      "name": "우다다다 교류회, 송년의 밤 [영덕]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "예주문화예술회관",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308968_261215_130628.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경상북도",
-      "price": "전석무료",
-      "timeInfo": "토요일(18:30)",
-      "organizer": "",
-      "cast": "강혜연 등",
-      "registeredAt": "2026-12-15",
-      "ticketLinks": [
-        {
-          "vendor": "예주문화예술회관(영덕문화관광재단)",
-          "color": "#888888",
-          "url": "https://www.ydct.org/yeju/showread/401",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307717",
-      "name": "유유상종 Vol.3: 우리끼리 크리스마스",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "서울마포음악창작소(구.뮤지스땅스)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307717_261130_104941.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 48,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "",
-      "cast": "유용민",
-      "registeredAt": "2026-11-30",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/5/bizes/1721816",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307548",
-      "name": "유키 후타미 트리오 with 김주환 [전주]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "로라뮤직-바인홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307548_261126_142421.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "전북특별자치도",
-      "price": "전석 66,000원",
-      "timeInfo": "토요일(19:30)",
-      "organizer": "",
-      "cast": "유키 후타미, 김주환, 박진교, 이성구 등",
-      "registeredAt": "2026-11-26",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1781798",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307777",
-      "name": "음악이 주는 선물 기획공연, 세남자 이야기 [김해]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "음악이주는선물",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307777_261130_135931.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경상남도",
-      "price": "전석 35,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "",
-      "cast": "윤경로, 박찬, 이지현, 황다영, 정홍일",
-      "registeredAt": "2026-11-30",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1203453",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF304657",
       "name": "이무진 전국투어 콘서트, 겨울 인사: From Winter [대구]",
       "startDate": "2026-12-19",
@@ -2078,88 +514,6 @@
           "vendor": "NOL티켓",
           "color": "#7B2FF2",
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015445",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF301794",
-      "name": "이은미 콘서트 with 오케스트라: 추억이 핀다 [대구]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "아양아트센터",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301794_260928_140320.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "대구광역시",
-      "price": "R석 132,000원, S석 110,000원, A석 99,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주)네오비즈컴퍼니, (주)하늘이엔티, (주)하늘이엔티",
-      "cast": "이은미 등",
-      "registeredAt": "2026-09-28",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "https://www.ticketlink.co.kr/product/65850",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1743741",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013699",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "타임티켓",
-          "color": "#888888",
-          "url": "https://timeticket.co.kr/product/7545",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF308027",
-      "name": "장들레 x 루카마이너: 겨울소품집",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "아트센터 림",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308027_261202_142336.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 66,000원",
-      "timeInfo": "토요일(15:00)",
-      "organizer": "(재) 도은, 아트센터 림(Artcenter LIM)",
-      "cast": "장한나, 장성일, 김상범, 이주호",
-      "registeredAt": "2026-12-02",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/67433",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1792594",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017221",
           "linkType": "direct"
         }
       ]
@@ -2191,44 +545,6 @@
       ]
     },
     {
-      "id": "PF305709",
-      "name": "조관우 MUSIC 콘서트: Blue Christmas [부산]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "소향씨어터",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305709_261109_110355.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "부산광역시",
-      "price": "R석 154,000원, S석 132,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "윤스토리엔터테인먼트",
-      "cast": "조관우",
-      "registeredAt": "2026-11-09",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/66816",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1773313",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016088",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF303812",
       "name": "조규찬 콘서트: Hello, Again [서울]",
       "startDate": "2026-12-19",
@@ -2255,38 +571,6 @@
       ]
     },
     {
-      "id": "PF301562",
-      "name": "조용필 & 위대한탄생 콘서트 [대구]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "엑스코(exco)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301562_260922_132420.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "대구광역시",
-      "price": "VIP석 176,000원, R석 165,000원, S석 143,000원, A석 110,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주) 와이피씨 (YPC), (주)에스제이이엔티",
-      "cast": "조용필 등",
-      "registeredAt": "2026-09-22",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1739997",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60208",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF303067",
       "name": "진진경 첫 서울 콘서트: 첫눈에",
       "startDate": "2026-12-19",
@@ -2308,166 +592,6 @@
           "vendor": "NOL티켓",
           "color": "#7B2FF2",
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014242",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF307161",
-      "name": "천진우와 구토유발자들 연말 단독공연: 크리스마스야, 미안해",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "롤링홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307161_261123_114717.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "현장판매 77,000원, 사전예약 66,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "롤링홀",
-      "cast": "천진우, 김태현, 양동훈, 한효빈, 이동민",
-      "registeredAt": "2026-11-23",
-      "ticketLinks": [
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214314",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF297379",
-      "name": "카즈미 타테이시 트리오 내한공연: 지브리, 재즈를 만나다 [광주]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "국립아시아문화전당",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF297379_260731_125520.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "전남광주통합특별시",
-      "price": "VIP석 88,000원, R석 77,000원, S석 66,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "지누락엔터테인먼트",
-      "cast": "타테이시 카즈미, 사토 시노부, 스즈키 마오",
-      "registeredAt": "2026-07-31",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/66366",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1758179",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26010847",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "멜론티켓",
-          "color": "#00C73C",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214116",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/60702",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF305109",
-      "name": "탁재훈쇼: 탁월한 쇼맨 [창원]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "KBS홀 [창원]",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305109_261102_150103.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경상남도",
-      "price": "R석 132,000원, S석 110,000원",
-      "timeInfo": "토요일(19:00)",
-      "organizer": "(주)아우라이엔에스",
-      "cast": "배성우",
-      "registeredAt": "2026-11-02",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015183",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF306435",
-      "name": "토요콘서트, 밴드특집: 원위 X 터치드 X 체리필터 [창원]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "성산아트홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306435_261113_172610.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경상남도",
-      "price": "R석 80,000원, S석 70,000원",
-      "timeInfo": "토요일(16:00)",
-      "organizer": "(재)창원문화재단",
-      "cast": "진용훈, 주하린, 강현구, 손동명, 이기욱, 조윤민, 김승빈 등",
-      "registeredAt": "2026-11-13",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1776708",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/61079",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF299887",
-      "name": "펜트하우스 내한 공연: Penthouse ONE MAN LIVE TOUR Neon Garden in Seoul",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "예스24 라이브홀 (구. 악스코리아)",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF299887_260902_131457.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "지정석 121,000원, 스탠딩석 110,000원",
-      "timeInfo": "토요일(19:00)",
-      "organizer": "(주)프라이빗커브",
-      "cast": "나미오카 신타로, 오오시마 마호, 스미노 하야토, 야노 신타로, 오오하라 타쿠마, 히라이 타츠노리",
-      "registeredAt": "2026-09-02",
-      "ticketLinks": [
-        {
-          "vendor": "YES24",
-          "color": "#003399",
-          "url": "https://ticket.yes24.com/Perf/59886",
           "linkType": "direct"
         }
       ]
@@ -2505,116 +629,6 @@
       ]
     },
     {
-      "id": "PF307368",
-      "name": "하늘바라기 6집 발매 기념 공연: 희망의 순례자들 [서울]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "다리 소극장",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307368_261125_100724.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "전석 30,000원",
-      "timeInfo": "토요일(19:00)",
-      "organizer": "",
-      "cast": "",
-      "registeredAt": "2026-11-25",
-      "ticketLinks": [
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/5/bizes/1783460",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF304713",
-      "name": "하모나이즈 콘서트: Winter & Christmas with 손승연 [화성]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "화성아트홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304713_261028_141835.gif",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경기도",
-      "price": "R석 40,000원, S석 30,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "(재) 화성시문화관광재단",
-      "cast": "손승연 등",
-      "registeredAt": "2026-10-28",
-      "ticketLinks": [
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015276",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF308790",
-      "name": "함안문화예술회관 송년기획 콘서트 시리즈 Ⅴ, 박창근 콘서트 [함안]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "함안문화예술회관",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308790_261211_155441.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "경상남도",
-      "price": "전석 50,000원",
-      "timeInfo": "토요일(17:00)",
-      "organizer": "함안문화예술회관",
-      "cast": "박창근",
-      "registeredAt": "2026-12-11",
-      "ticketLinks": [
-        {
-          "vendor": "함안문화예술회관",
-          "color": "#888888",
-          "url": "https://haman.lodev.kr/eventView.do?group_id=2002459",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
-      "id": "PF302279",
-      "name": "허각 전국투어 콘서트, 공연각: 사이 [서울 광진]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "세종대학교 대양홀",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302279_261001_153208.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "서울특별시",
-      "price": "VIP석 154,000원, R석 143,000원",
-      "timeInfo": "토요일(18:00)",
-      "organizer": "(주)감각컴퍼니",
-      "cast": "허각",
-      "registeredAt": "2026-10-01",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/65956",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1747688",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF305691",
       "name": "현대카드 Curated 110, ADOY",
       "startDate": "2026-12-19",
@@ -2641,45 +655,13 @@
       ]
     },
     {
-      "id": "PF307112",
-      "name": "힐링보이스 전국투어 콘서트 [대전]",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "디딤돌교회",
-      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307112_261214_101934.jpg",
-      "state": "공연중",
-      "source": "performance_api",
-      "tier": "concert",
-      "category": "콘서트",
-      "region": "대전광역시",
-      "price": "S석 30,000원",
-      "timeInfo": "토요일(14:00)",
-      "organizer": "CGN((재) 온누리 선교재단), CGN((재) 온누리 선교재단)",
-      "cast": "김성신, 김성결, 김호준, 임보민, 김영우 등",
-      "registeredAt": "2026-11-20",
-      "ticketLinks": [
-        {
-          "vendor": "티켓링크",
-          "color": "#E31C79",
-          "url": "http://www.ticketlink.co.kr/product/67167",
-          "linkType": "direct"
-        },
-        {
-          "vendor": "네이버N예약",
-          "color": "#888888",
-          "url": "https://booking.naver.com/booking/12/bizes/1783450",
-          "linkType": "direct"
-        }
-      ]
-    },
-    {
       "id": "PF306765",
       "name": "9와 숫자들 연말공연: 상상 and the Numbers",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
       "venue": "KT&G 상상마당 라이브홀 [마포]",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306765_261118_103613.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2705,7 +687,7 @@
       "endDate": "2026-12-20",
       "venue": "사운드스테이션MA",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308408_261207_162537.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2731,7 +713,7 @@
       "endDate": "2026-12-20",
       "venue": "큐브컨벤션센터(CCC)",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306952_261119_124013.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "major",
       "category": "EDM/워터",
@@ -2757,7 +739,7 @@
       "endDate": "2026-12-20",
       "venue": "스트레인지 프룻",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307955_261202_103437.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2783,7 +765,7 @@
       "endDate": "2026-12-20",
       "venue": "KBS스포츠월드(아레나)",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306995_261119_145833.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2827,7 +809,7 @@
       "endDate": "2026-12-20",
       "venue": "우무지",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308865_261214_131955.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2853,7 +835,7 @@
       "endDate": "2026-12-20",
       "venue": "예스24 원더로크홀",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300124_260904_111331.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2879,7 +861,7 @@
       "endDate": "2026-12-20",
       "venue": "KBS홀 [부산]",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304079_261021_162654.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2917,7 +899,7 @@
       "endDate": "2026-12-20",
       "venue": "채널 1969",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308075_261203_104309.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2943,7 +925,7 @@
       "endDate": "2026-12-20",
       "venue": "XSCALA(엑스칼라)",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306651_261117_101600.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2969,7 +951,7 @@
       "endDate": "2026-12-20",
       "venue": "Vel.R 벨르 (구. 벨로주 [홍대])",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304499_261026_153331.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -2995,7 +977,7 @@
       "endDate": "2026-12-20",
       "venue": "아스트라홀",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306482_261116_125958.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3021,7 +1003,7 @@
       "endDate": "2026-12-20",
       "venue": "CJ아지트 광흥창",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308319_261216_085512.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3037,12 +1019,6 @@
           "color": "#888888",
           "url": "https://booking.naver.com/booking/5/bizes/1795043",
           "linkType": "direct"
-        },
-        {
-          "vendor": "NOL티켓",
-          "color": "#7B2FF2",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017230",
-          "linkType": "direct"
         }
       ]
     },
@@ -3053,7 +1029,7 @@
       "endDate": "2026-12-20",
       "venue": "팝티스트 홀(POPTIST HALL)",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306752_261117_171622.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3079,7 +1055,7 @@
       "endDate": "2026-12-20",
       "venue": "영천시민회관",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305474_261104_143814.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3097,9 +1073,21 @@
           "linkType": "direct"
         },
         {
+          "vendor": "네이버N예약",
+          "color": "#888888",
+          "url": "https://booking.naver.com/booking/12/bizes/1769779",
+          "linkType": "direct"
+        },
+        {
           "vendor": "NOL티켓",
           "color": "#7B2FF2",
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015791",
+          "linkType": "direct"
+        },
+        {
+          "vendor": "YES24",
+          "color": "#003399",
+          "url": "https://ticket.yes24.com/Perf/60905",
           "linkType": "direct"
         }
       ]
@@ -3111,7 +1099,7 @@
       "endDate": "2026-12-20",
       "venue": "롤링홀",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304897_261030_111052.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3137,7 +1125,7 @@
       "endDate": "2026-12-20",
       "venue": "웨스트브릿지 라이브홀",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307992_261202_130508.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3163,7 +1151,7 @@
       "endDate": "2026-12-20",
       "venue": "베리어스 재즈클럽",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306475_261116_123410.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3189,7 +1177,7 @@
       "endDate": "2026-12-20",
       "venue": "베리어스 재즈클럽",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306437_261113_180801.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3221,7 +1209,7 @@
       "endDate": "2026-12-20",
       "venue": "경기아트센터(구. 경기도문화의전당)",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305539_261105_124923.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3259,7 +1247,7 @@
       "endDate": "2026-12-20",
       "venue": "청주 오스코",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305257_261208_164357.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3291,7 +1279,7 @@
       "endDate": "2026-12-20",
       "venue": "공상온도",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307170_261123_124828.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3317,7 +1305,7 @@
       "endDate": "2026-12-20",
       "venue": "숲세권 라이브 카인드스퀘어점",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308716_261210_163303.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3343,7 +1331,7 @@
       "endDate": "2026-12-20",
       "venue": "후케즈",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307004_261119_152212.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3369,7 +1357,7 @@
       "endDate": "2026-12-20",
       "venue": "금잔커피앤디저트",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308150_261203_145959.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3395,7 +1383,7 @@
       "endDate": "2026-12-21",
       "venue": "명화라이브홀",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307400_261125_112359.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3421,7 +1409,7 @@
       "endDate": "2026-12-20",
       "venue": "대전예술가의집",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307373_261125_101634.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3447,7 +1435,7 @@
       "endDate": "2026-12-20",
       "venue": "음악공간 중력장",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307019_261119_162528.png",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3473,7 +1461,7 @@
       "endDate": "2026-12-20",
       "venue": "살롱 문보우",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306228_261112_130423.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3499,7 +1487,7 @@
       "endDate": "2026-12-20",
       "venue": "예스24 라이브홀 (구. 악스코리아)",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF298903_260820_103019.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3525,7 +1513,7 @@
       "endDate": "2026-12-20",
       "venue": "성남아트센터",
       "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF295748_260710_095837.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "source": "performance_api",
       "tier": "concert",
       "category": "콘서트",
@@ -3537,9 +1525,33 @@
       "registeredAt": "2026-07-10",
       "ticketLinks": [
         {
+          "vendor": "티켓링크",
+          "color": "#E31C79",
+          "url": "http://www.ticketlink.co.kr/product/66440",
+          "linkType": "direct"
+        },
+        {
+          "vendor": "네이버N예약",
+          "color": "#888888",
+          "url": "https://booking.naver.com/booking/12/bizes/1758154",
+          "linkType": "direct"
+        },
+        {
           "vendor": "NOL티켓",
           "color": "#7B2FF2",
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009563",
+          "linkType": "direct"
+        },
+        {
+          "vendor": "멜론티켓",
+          "color": "#00C73C",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214111",
+          "linkType": "direct"
+        },
+        {
+          "vendor": "YES24",
+          "color": "#003399",
+          "url": "https://ticket.yes24.com/Perf/60698",
           "linkType": "direct"
         }
       ]
